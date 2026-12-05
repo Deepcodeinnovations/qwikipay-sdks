@@ -1,0 +1,11 @@
+[project]
+name = "qwikipay"
+version = "1.0.0"
+description = "QwikiPay payments for Python servers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

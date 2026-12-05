@@ -1,0 +1,5 @@
+name: qwikipay
+description: QwikiPay payments for Flutter apps. Card tokens, hosted checkout and next-step handling with the public key.
+version: 1.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
