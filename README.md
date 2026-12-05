@@ -3,7 +3,7 @@
 | Package | For | Key | Folder |
 |---|---|---|---|
 | `qwikipay` (Python 3.10+) | your server | secret | `python/` |
-| `@qwikipay/node` (Node 18+) | your server | secret | `node/` |
+| `qwikipay` (Node 18+) | your server | secret | `node/` |
 | `qwikipay/qwikipay-php` (PHP 8.1+) | your server | secret | `php/` |
 | `qwikipay` (Dart / Flutter) | your app | public | `flutter/` |
 

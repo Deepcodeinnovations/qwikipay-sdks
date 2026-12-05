@@ -1,7 +1,7 @@
-# @qwikipay/node
+# qwikipay
 
 ```ts
-import { QwikiPay, verifyWebhook } from '@qwikipay/node'
+import { QwikiPay, verifyWebhook } from 'qwikipay'
 
 const qp = new QwikiPay(process.env.QWIKIPAY_SECRET_KEY!, { business: 'qp_biz_test_...' })
 const charge = await qp.charges.create({ reference: orderId, amount: '50000', currency: 'UGX',

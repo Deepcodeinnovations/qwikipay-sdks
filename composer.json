@@ -1,0 +1,21 @@
+{
+  "name": "qwikipay/qwikipay-php",
+  "description": "QwikiPay payments for PHP servers",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": [
+      "php/src/QwikiPay.php"
+    ]
+  },
+  "homepage": "https://docs.qwikipay.com",
+  "support": {
+    "source": "https://github.com/Deepcodeinnovations/qwikipay-sdks",
+    "docs": "https://docs.qwikipay.com"
+  }
+}
